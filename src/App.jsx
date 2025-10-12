@@ -25,6 +25,83 @@ const skills = [
   { name: 'PyMongo', level: 70, category: 'database' }
 ];
 
+const certificationsData = {
+  'google-cybersecurity': {
+    title: 'Google Cybersecurity Professional Certificate',
+    issuer: 'Google Career Certificates via Coursera',
+    icon: '🛡️',
+    status: 'COMPLETED',
+    shortDescription: 'Comprehensive 8-course cybersecurity program covering fundamentals, risk management, and hands-on skills.',
+    description: 'Comprehensive 8-course program covering cybersecurity fundamentals, risk management, network security, Linux & SQL, threat detection, incident response, and Python automation. Designed to prepare for entry-level cybersecurity roles.',
+    completionDate: 'August 5, 2024',
+    skills: ['Python Programming', 'Linux & SQL', 'SIEM Tools', 'IDS Systems', 'Risk Assessment', 'Incident Response'],
+    stats: {
+      courses: '8 Completed',
+      certificateId: '1X0LULRAI8PD',
+      provider: 'Coursera'
+    },
+    verificationLink: 'https://coursera.org/verify/professional-cert/1X0LULRAI8PD'
+  },
+  'tryhackme-presecurity': {
+    title: 'TryHackMe Pre Security',
+    issuer: 'TryHackMe',
+    icon: '🚀',
+    status: 'COMPLETED',
+    shortDescription: 'Foundational cybersecurity learning path with hands-on practical labs and security fundamentals.',
+    description: 'Foundational cybersecurity learning path covering web application security, network security, Linux fundamentals, and Windows security basics. Hands-on practical learning approach.',
+    completionDate: 'May 19, 2025',
+    skills: ['Web Security', 'Network Basics', 'Linux Fundamentals', 'Windows Security', 'Practical Labs'],
+    stats: {
+      timeCompleted: '7h 38m',
+      certificateId: 'THM-VA14RP0H4C',
+      provider: 'TryHackMe'
+    }
+  },
+  'forage-commonwealth': {
+    title: 'Commonwealth Bank Cybersecurity Job Simulation',
+    issuer: 'Forage Virtual Experience Platform',
+    icon: '🏦',
+    status: 'COMPLETED',
+    shortDescription: 'Real-world cybersecurity job simulation with practical banking security scenarios.',
+    description: 'Practical job simulation covering real-world cybersecurity tasks in a banking environment. Completed hands-on exercises in data analysis, incident response, security awareness, and penetration testing.',
+    completionDate: 'August 13, 2024',
+    skills: ['Data Analysis', 'Incident Response', 'Security Awareness', 'Penetration Testing', 'Banking Security'],
+    stats: {
+      duration: 'Jul-Aug 2024',
+      verificationCode: 'kPCFPaLQgWcrsM7Zh',
+      provider: 'Forage'
+    }
+  },
+  'comptia-security': {
+    title: 'CompTIA Security+',
+    issuer: 'CompTIA',
+    icon: '🔐',
+    status: 'IN_PROGRESS',
+    shortDescription: 'Industry-standard certification covering cybersecurity fundamentals and threat management.',
+    description: 'Industry-standard certification covering cybersecurity fundamentals, threat management, cryptography, identity management, and security architecture. Currently preparing for the exam.',
+    expectedDate: '2025',
+    skills: ['Security Frameworks', 'Cryptography', 'Identity Management', 'Vulnerability Assessment', 'Security Architecture'],
+    stats: {
+      progress: '75%',
+      provider: 'CompTIA'
+    }
+  },
+  'future-certs': {
+    title: 'Future Certifications',
+    issuer: 'Various Providers',
+    icon: '🎯',
+    status: 'PLANNED',
+    shortDescription: 'Advanced cybersecurity certifications to deepen expertise in offensive and defensive security.',
+    description: 'Planning to pursue advanced cybersecurity certifications including CEH (Ethical Hacking), CISSP, or cloud security certifications to deepen expertise in offensive and defensive security.',
+    timeline: '2025+',
+    skills: ['Ethical Hacking', 'Penetration Testing', 'Cloud Security', 'Advanced Threats'],
+    stats: {
+      timeline: '2025+',
+      focus: 'Advanced Security'
+    }
+  }
+};
+
 const projectsData = {
   'urban-unity': {
     title: 'UrbanUnity',
@@ -126,105 +203,270 @@ const projectsData = {
     }
   },
 
-  'phishy': {
-    title: 'Phishy',
-    subtitle: 'AI-Powered Cybersecurity Training Platform',
-    icon: '🎯',
-    status: 'COMING_SOON',
-    shortDescription: 'A comprehensive cybersecurity training platform that leverages artificial intelligence to create realistic phishing simulations, analyze security metrics, and provide intelligent insights.',
-    description: 'Phishy is a cutting-edge cybersecurity training platform that combines artificial intelligence, machine learning, and advanced analytics to deliver enterprise-grade security awareness programs. The platform generates realistic phishing simulations using Mistral 7B LLM, provides real-time analytics, and offers conversational AI assistance for comprehensive security training and assessment.',
-    
+  'optimax': {
+    title: 'OptimaX',
+    subtitle: 'Intelligent SQL Chat Application',
+    icon: '💬',
+    status: 'COMPLETED',
+    shortDescription: 'AI-Powered Natural Language to SQL with 100% Local Execution - Query 7.7M+ traffic accident records using natural language with 70-80% faster response times.',
+    description: 'OptimaX is an intelligent SQL chat application that allows users to query traffic accident data using natural language. Built with modern web technologies and powered by local LLMs via Ollama, it delivers fast, secure, and privacy-focused database interactions without any cloud dependencies. Features heuristic routing, multi-level caching, and real-time chart visualization.',
+
     keyFeatures: [
       {
-        icon: '🤖',
-        title: 'AI-Powered Email Generation',
-        description: 'Mistral 7B Integration via Ollama for generating realistic phishing emails with multiple scenarios and psychological techniques'
+        icon: '💬',
+        title: 'Natural Language Queries',
+        description: 'Ask questions in plain English and get SQL results instantly with intelligent query understanding'
+      },
+      {
+        icon: '🔒',
+        title: '100% Local Execution',
+        description: 'All AI processing runs locally via Ollama (Phi-3 Mini, Qwen2.5-Coder 3B) - no cloud APIs required'
+      },
+      {
+        icon: '⚡',
+        title: 'Lightning Fast Performance',
+        description: '70-80% faster with heuristic routing and multi-level caching (99.6% faster for cached queries)'
+      },
+      {
+        icon: '🎨',
+        title: 'Modern Glass UI',
+        description: 'Beautiful glass morphism design with smooth animations and intuitive user experience'
       },
       {
         icon: '📊',
-        title: 'Advanced Analytics Engine',
-        description: 'Dual processing with Pandas/Polars, real-time metrics, predictive forecasting, and automated risk assessment'
+        title: 'Real-time Charts',
+        description: 'Automatic chart detection and visualization with Chart.js for data insights'
       },
       {
-        icon: '💬',
-        title: 'Intelligent Assistant',
-        description: 'LangChain-powered conversational AI with semantic search, report generation, and multi-modal analysis'
-      },
-      {
-        icon: '🔍',
-        title: 'Comprehensive Tracking',
-        description: 'Real-time click monitoring, behavioral analytics, pattern recognition, and training effectiveness metrics'
-      },
-      {
-        icon: '🔮',
-        title: 'Predictive Analytics',
-        description: 'Prophet-based time series forecasting for security trend prediction and anomaly detection'
-      },
-      {
-        icon: '🛡️',
-        title: 'Security Compliance',
-        description: 'Enterprise-grade security features with input validation, rate limiting, and data privacy protection'
+        icon: '🔧',
+        title: 'Developer Tools',
+        description: 'Built-in debug panel with SQL query inspection and performance metrics'
       }
     ],
 
     techStack: {
       frontend: [
-        { name: 'Vanilla JavaScript', level: 88 },
-        { name: 'Modern CSS3', level: 92 },
-        { name: 'HTML5', level: 95 },
-        { name: 'Chart.js', level: 85 },
+        { name: 'Angular 20', level: 95 },
+        { name: 'TypeScript 5.9', level: 92 },
+        { name: 'SCSS', level: 90 },
+        { name: 'Chart.js', level: 88 },
+        { name: 'ng2-charts', level: 85 },
+        { name: 'RxJS', level: 90 }
+      ],
+      backend: [
+        { name: 'FastAPI', level: 95 },
+        { name: 'Python 3.10+', level: 92 },
+        { name: 'Ollama (Phi-3, Qwen2.5)', level: 90 },
+        { name: 'llama-index', level: 88 },
+        { name: 'SQLAlchemy', level: 85 }
+      ],
+      services: [
+        { name: 'PostgreSQL 14+', level: 92 },
+        { name: 'Heuristic Routing', level: 90 },
+        { name: 'Multi-level Cache', level: 88 },
+        { name: 'Async Processing', level: 85 }
+      ]
+    },
+
+    apiEndpoints: [
+      {
+        method: 'POST',
+        endpoint: '/chat',
+        description: 'Send natural language queries and get SQL results with automatic chart detection'
+      },
+      {
+        method: 'GET',
+        endpoint: '/performance',
+        description: 'Get real-time performance metrics including cache hit rate and response times'
+      },
+      {
+        method: 'GET',
+        endpoint: '/table-info',
+        description: 'Get database schema information and table structure'
+      },
+      {
+        method: 'GET',
+        endpoint: '/system-prompts',
+        description: 'Get current system prompts for LLM customization'
+      },
+      {
+        method: 'POST',
+        endpoint: '/system-prompts',
+        description: 'Update system prompts for fine-tuning query understanding'
+      }
+    ],
+
+    userRoles: [
+      {
+        role: 'Data Analysts',
+        icon: '📊',
+        features: ['Natural Language Queries', 'Real-time Visualization', 'Export Results', 'Query History']
+      },
+      {
+        role: 'Developers',
+        icon: '👨‍💻',
+        features: ['SQL Inspection', 'Performance Metrics', 'Debug Panel', 'API Integration']
+      },
+      {
+        role: 'Business Users',
+        icon: '👔',
+        features: ['Simple Query Interface', 'Automatic Charts', 'Insights Dashboard', 'No SQL Required']
+      }
+    ],
+
+    impact: {
+      organizations: 'Democratizes database access with natural language queries, eliminating the need for SQL expertise while maintaining 100% data privacy through local execution',
+      users: 'Query complex datasets effortlessly with conversational interface, get instant visualizations, and benefit from 70-80% faster response times',
+      technology: 'Showcases advanced optimization techniques: heuristic routing (60-80% hit rate), multi-level caching (99.6% faster), and local LLM integration for privacy-first AI'
+    },
+
+    stats: [
+      { label: 'Dataset Size', value: '7.7M+', icon: '📊' },
+      { label: 'Speed Boost', value: '70-80%', icon: '⚡' },
+      { label: 'Cache Hit Rate', value: '99.6%', icon: '🎯' },
+      { label: 'Privacy', value: '100%', icon: '🔒' }
+    ],
+
+    links: {
+      github: 'https://github.com/yourusername/optimax',
+      live: 'http://localhost:4200',
+      demo: 'http://localhost:8002/docs'
+    }
+  },
+
+  'phishy': {
+    title: 'Phishy',
+    subtitle: 'Advanced Cybersecurity Training Platform',
+    icon: '🎯',
+    status: 'COMPLETED',
+    shortDescription: 'A comprehensive phishing simulation and training platform powered by AI/LLM technology for security awareness training with advanced analytics and forecasting capabilities.',
+    description: 'Phishy is an advanced cybersecurity training platform that leverages AI-powered phishing simulation with comprehensive analytics and forecasting. Built with FastAPI and powered by Mistral 7B via Ollama, it provides realistic phishing scenarios, tracks user behavior, and delivers actionable security insights through natural language queries and predictive analytics.',
+    
+    keyFeatures: [
+      {
+        icon: '🤖',
+        title: 'AI-Generated Phishing Emails',
+        description: 'Uses Mistral 7B via Ollama for realistic phishing simulations with multiple scenario types and advanced targeting'
+      },
+      {
+        icon: '📊',
+        title: 'Dual-Engine Analytics',
+        description: 'Advanced analytics with Pandas and Polars for performance comparison, comprehensive metrics, and user profiling'
+      },
+      {
+        icon: '💬',
+        title: 'LangChain Admin Assistant',
+        description: 'AI-powered assistant for security insights, natural language queries, and automated report generation'
+      },
+      {
+        icon: '🔮',
+        title: 'Prophet Forecasting',
+        description: 'Click trend forecasting, risk assessment, and predictive analytics for security planning'
+      },
+      {
+        icon: '🔍',
+        title: 'Historical Query System',
+        description: 'LlamaIndex-powered natural language queries over historical data with vector indexing and semantic search'
+      },
+      {
+        icon: '📈',
+        title: 'Comprehensive Tracking',
+        description: 'Real-time click logging, user behavior analysis, and detailed training effectiveness metrics'
+      }
+    ],
+
+    techStack: {
+      frontend: [
+        { name: 'FastAPI Docs UI', level: 95 },
+        { name: 'Interactive API', level: 92 },
+        { name: 'Real-time Analytics', level: 88 },
+        { name: 'Training Materials', level: 85 },
         { name: 'Responsive Design', level: 90 }
       ],
       backend: [
-        { name: 'FastAPI (Python)', level: 92 },
-        { name: 'LangChain', level: 85 },
-        { name: 'LlamaIndex', level: 82 },
-        { name: 'Pandas/Polars', level: 88 },
-        { name: 'Prophet', level: 80 }
+        { name: 'FastAPI (Python)', level: 95 },
+        { name: 'Ollama (Mistral 7B)', level: 90 },
+        { name: 'LangChain', level: 88 },
+        { name: 'LlamaIndex', level: 85 },
+        { name: 'Prophet Forecasting', level: 82 }
       ],
       services: [
-        { name: 'Ollama (Mistral 7B)', level: 85 },
-        { name: 'REST API Design', level: 90 },
-        { name: 'CSV Data Processing', level: 88 },
-        { name: 'Async Operations', level: 85 }
+        { name: 'Pandas Analytics', level: 92 },
+        { name: 'Polars Processing', level: 88 },
+        { name: 'CSV Data Storage', level: 90 },
+        { name: 'Uvicorn Server', level: 85 },
+        { name: 'Docker Support', level: 80 }
       ]
     },
+
+    apiEndpoints: [
+      {
+        method: 'POST',
+        endpoint: '/llm/generate-email',
+        description: 'Generate AI-powered phishing emails with custom scenarios'
+      },
+      {
+        method: 'POST',
+        endpoint: '/analytics/analyze',
+        description: 'Advanced analytics with Pandas/Polars dual-engine processing'
+      },
+      {
+        method: 'POST',
+        endpoint: '/admin/query',
+        description: 'Natural language queries to LangChain admin assistant'
+      },
+      {
+        method: 'POST',
+        endpoint: '/forecast/generate',
+        description: 'Generate click trend forecasts with Prophet'
+      },
+      {
+        method: 'POST',
+        endpoint: '/query/historical',
+        description: 'Natural language queries over historical data'
+      },
+      {
+        method: 'GET',
+        endpoint: '/track/click',
+        description: 'Track user clicks with comprehensive logging'
+      }
+    ],
 
     userRoles: [
       {
         role: 'Security Administrators',
         icon: '👨‍💼',
-        features: ['Campaign Management', 'Analytics Dashboard', 'Risk Assessment', 'Report Generation']
+        features: ['AI Email Generation', 'Advanced Analytics', 'Risk Assessment', 'Forecasting Dashboard']
       },
       {
-        role: 'Employees/Trainees',
+        role: 'Training Participants',
         icon: '👥',
-        features: ['Phishing Simulations', 'Training Materials', 'Progress Tracking', 'Feedback System']
+        features: ['Phishing Simulations', 'Click Tracking', 'Training Materials', 'Behavior Analysis']
       },
       {
         role: 'AI Assistant',
         icon: '🤖',
-        features: ['Conversational Analysis', 'Historical Queries', 'Smart Recommendations', 'Automated Insights']
+        features: ['Natural Language Queries', 'Historical Analysis', 'Automated Reports', 'Conversation History']
       }
     ],
 
     impact: {
-      organizations: 'Measurable improvement in security awareness, reduced susceptibility to real phishing attacks, automated training reduces costs',
-      employees: 'Enhanced security knowledge, practical phishing recognition skills, personalized training experience',
-      security: 'Quantifiable risk reduction, compliance support, data-driven security decisions, scalable training programs'
+      organizations: 'Advanced phishing simulation platform with AI-powered email generation, comprehensive analytics, and predictive forecasting for proactive security training',
+      employees: 'Realistic training scenarios powered by AI, detailed performance tracking, and personalized learning paths based on behavior analysis',
+      security: 'Data-driven security insights, predictive risk assessment, trend forecasting, and automated report generation for informed decision-making'
     },
 
     stats: [
-      { label: 'AI Models', value: '3+', icon: '🤖' },
-      { label: 'Analytics', value: 'Real-time', icon: '📊' },
-      { label: 'Architecture', value: 'Modular', icon: '🏗️' },
-      { label: 'Processing', value: 'Async', icon: '⚡' }
+      { label: 'API Endpoints', value: '20+', icon: '🔗' },
+      { label: 'AI Frameworks', value: '4', icon: '🤖' },
+      { label: 'Analytics Engines', value: '2', icon: '📊' },
+      { label: 'Status', value: 'Production', icon: '🚀' }
     ],
 
     links: {
-      github: '#',
-      live: '#',
-      demo: '#'
+      github: 'https://github.com/raisenthomas/phishy',
+      live: 'http://localhost:8000',
+      demo: 'http://localhost:8000/docs'
     }
   }
 };
@@ -236,7 +478,13 @@ export default function App() {
   const [skillsVisible, setSkillsVisible] = useState(false);
   const [aboutVisible, setAboutVisible] = useState(false);
   const [projectsVisible, setProjectsVisible] = useState(false);
+  const [certificationsVisible, setCertificationsVisible] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
+  const [selectedCertification, setSelectedCertification] = useState(null);
+  const [activeSection, setActiveSection] = useState('home');
+  const [showNavigation, setShowNavigation] = useState(false);
+  const [isScrolling, setIsScrolling] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -258,10 +506,56 @@ export default function App() {
 
   useEffect(() => {
     if (showIntro) {
+      // Mobile touch optimization
+      const isMobile = window.innerWidth <= 768;
+      if (isMobile) {
+        // Prevent zoom on double tap for better UX
+        let lastTouchEnd = 0;
+        const preventZoom = (e) => {
+          const now = (new Date()).getTime();
+          if (now - lastTouchEnd <= 300) {
+            e.preventDefault();
+          }
+          lastTouchEnd = now;
+        };
+        document.addEventListener('touchend', preventZoom, { passive: false });
+      }
+
       const handleScroll = () => {
+        const sections = [
+          { id: 'home', element: document.querySelector('.header-section') },
+          { id: 'about', element: document.getElementById('about') },
+          { id: 'skills', element: document.getElementById('skills') },
+          { id: 'projects', element: document.getElementById('projects') },
+          { id: 'certifications', element: document.getElementById('certifications') },
+          { id: 'contact', element: document.querySelector('.contact-section') }
+        ];
+
+        // Show navigation after scrolling past header
+        const scrollY = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = Math.min((scrollY / docHeight) * 100, 100);
+        
+        setShowNavigation(scrollY > window.innerHeight * 0.5);
+        setScrollProgress(progress);
+
+        // Determine active section
+        let currentActive = 'home';
+        sections.forEach(({ id, element }) => {
+          if (element) {
+            const rect = element.getBoundingClientRect();
+            if (rect.top <= window.innerHeight * 0.5 && rect.bottom >= window.innerHeight * 0.5) {
+              currentActive = id;
+            }
+          }
+        });
+        setActiveSection(currentActive);
+
+        // Existing visibility logic
         const aboutSection = document.getElementById('about');
         const skillsSection = document.getElementById('skills');
         const projectsSection = document.getElementById('projects');
+        const certificationsSection = document.getElementById('certifications');
         
         if (aboutSection) {
           const aboutRect = aboutSection.getBoundingClientRect();
@@ -283,21 +577,73 @@ export default function App() {
             setProjectsVisible(true);
           }
         }
+
+        if (certificationsSection) {
+          const certificationsRect = certificationsSection.getBoundingClientRect();
+          if (certificationsRect.top < window.innerHeight * 0.7) {
+            setCertificationsVisible(true);
+          }
+        }
       };
 
       window.addEventListener('scroll', handleScroll);
       setTimeout(() => setAboutVisible(true), 500);
       setTimeout(() => setSkillsVisible(true), 1000);
       setTimeout(() => setProjectsVisible(true), 1500);
+      setTimeout(() => setCertificationsVisible(true), 2000);
       
       return () => window.removeEventListener('scroll', handleScroll);
     }
   }, [showIntro]);
 
   const scrollToSection = (sectionId) => {
-    const element = document.getElementById(sectionId);
+    let element;
+    
+    if (sectionId === 'home') {
+      element = document.querySelector('.header-section');
+    } else if (sectionId === 'contact') {
+      element = document.querySelector('.contact-section');
+    } else {
+      element = document.getElementById(sectionId);
+    }
+    
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      // Set scrolling state
+      setIsScrolling(true);
+      
+      // Get the element's position
+      const elementTop = element.offsetTop;
+      const isMobile = window.innerWidth <= 768;
+      const offsetHeight = showNavigation ? (isMobile ? 56 : 64) : 0; // Account for navigation bar height
+      const targetPosition = elementTop - offsetHeight;
+      
+      // Custom smooth scroll with easing - optimized for mobile
+      const startPosition = window.pageYOffset;
+      const distance = targetPosition - startPosition;
+      const duration = Math.min(Math.abs(distance) / (isMobile ? 2 : 1.5), isMobile ? 800 : 1200); // Faster on mobile
+      let startTime = null;
+      
+      const easeInOutQuart = (t) => {
+        return t < 0.5 ? 8 * t * t * t * t : 1 - 8 * (--t) * t * t * t;
+      };
+      
+      const animation = (currentTime) => {
+        if (startTime === null) startTime = currentTime;
+        const timeElapsed = currentTime - startTime;
+        const progress = Math.min(timeElapsed / duration, 1);
+        const ease = easeInOutQuart(progress);
+        
+        window.scrollTo(0, startPosition + distance * ease);
+        
+        if (progress < 1) {
+          requestAnimationFrame(animation);
+        } else {
+          setActiveSection(sectionId);
+          setIsScrolling(false);
+        }
+      };
+      
+      requestAnimationFrame(animation);
     }
   };
 
@@ -311,9 +657,49 @@ export default function App() {
     document.body.style.overflow = 'unset';
   };
 
+  const openCertificationModal = (certKey) => {
+    setSelectedCertification(certKey);
+    document.body.style.overflow = 'hidden';
+  };
+
+  const closeCertificationModal = () => {
+    setSelectedCertification(null);
+    document.body.style.overflow = 'unset';
+  };
+
   if (showIntro) {
     return (
-      <div className="app">
+      <div className={`app ${isScrolling ? 'scrolling' : ''}`}>
+        {/* Navigation Bar */}
+        <nav className={`navigation ${showNavigation ? 'visible' : ''}`}>
+          <div className="scroll-progress" style={{width: `${scrollProgress}%`}}></div>
+          <div className="nav-container">
+            <div className="nav-brand">
+              <span>&gt;</span> Raisen.dev
+            </div>
+            <div className="nav-links">
+              {[
+                { id: 'home', label: 'Home', icon: '🏠' },
+                { id: 'about', label: 'About', icon: '👨‍💻' },
+                { id: 'skills', label: 'Skills', icon: '⚡' },
+                { id: 'projects', label: 'Projects', icon: '🚀' },
+                { id: 'certifications', label: 'Certs', icon: '🛡️' },
+                { id: 'contact', label: 'Contact', icon: '📧' }
+              ].map(({ id, label, icon }) => (
+                <button
+                  key={id}
+                  onClick={() => scrollToSection(id)}
+                  disabled={isScrolling}
+                  className={`nav-link ${activeSection === id ? 'active' : ''} ${isScrolling ? 'disabled' : ''}`}
+                >
+                  <span className="nav-icon">{icon}</span>
+                  <span className="nav-label">{label}</span>
+                  {isScrolling && activeSection === id && <span className="loading-spinner"></span>}
+                </button>
+              ))}
+            </div>
+          </div>
+        </nav>
         {/* Header Section */}
         <div className="header-section">
           <div className="intro">
@@ -336,8 +722,11 @@ export default function App() {
               <button onClick={() => scrollToSection('about')} className="btn btn-outline">
                 &gt; About.exe
               </button>
-              <button onClick={() => scrollToSection('skills')} className="btn btn-filled">
+              <button onClick={() => scrollToSection('skills')} className="btn btn-outline">
                 &gt; Skills.json
+              </button>
+              <button onClick={() => scrollToSection('projects')} className="btn btn-filled">
+                &gt; Projects.dir
               </button>
             </div>
 
@@ -387,24 +776,11 @@ export default function App() {
                     <div className="stat-label">Student</div>
                   </div>
                   <div className="stat-item">
-                    <div className="stat-number">2</div>
+                    <div className="stat-number">3</div>
                     <div className="stat-label">Projects Completed</div>
                   </div>
                 </div>
 
-                <div className="active-projects">
-                  <h3 className="projects-title">
-                    <span>&gt;</span> Active Projects
-                  </h3>
-                  <div className="project-buttons">
-                    <button className="btn btn-outline project-btn">
-                      &gt; Project Alpha
-                    </button>
-                    <button className="btn btn-outline project-btn">
-                      &gt; Project Beta
-                    </button>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -458,7 +834,7 @@ export default function App() {
               <button onClick={() => scrollToSection('projects')} className="btn btn-outline">
                 &gt; View Projects
               </button>
-              <button className="btn btn-filled">
+              <button onClick={() => scrollToSection('contact')} className="btn btn-filled">
                 &gt; Contact Me
               </button>
             </div>
@@ -513,35 +889,79 @@ export default function App() {
 
               <div className="project-card">
                 <div className="project-header">
-                  <div className="project-icon">🎯</div>
+                  <div className="project-icon">💬</div>
                   <div className="project-status">
-                    <span className="status-indicator pending"></span>
-                    <span className="status-text">COMING SOON</span>
+                    <span className="status-indicator active"></span>
+                    <span className="status-text">COMPLETED</span>
                   </div>
                 </div>
-                
+
+                <h3 className="project-title">&gt; OptimaX</h3>
+                <p className="project-description">
+                  {projectsData['optimax'].shortDescription}
+                </p>
+
+                <div className="project-tech">
+                  <span className="tech-tag">Angular</span>
+                  <span className="tech-tag">FastAPI</span>
+                  <span className="tech-tag">PostgreSQL</span>
+                  <span className="tech-tag">Ollama</span>
+                </div>
+
+                <div className="project-actions">
+                  <button
+                    onClick={() => openProjectModal('optimax')}
+                    className="btn btn-outline project-action-btn"
+                  >
+                    &gt; View Details
+                  </button>
+                  <a
+                    href="http://localhost:4200"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-filled project-action-btn"
+                  >
+                    &gt; Live Demo
+                  </a>
+                </div>
+              </div>
+
+              <div className="project-card">
+                <div className="project-header">
+                  <div className="project-icon">🎯</div>
+                  <div className="project-status">
+                    <span className="status-indicator active"></span>
+                    <span className="status-text">COMPLETED</span>
+                  </div>
+                </div>
+
                 <h3 className="project-title">&gt; Phishy</h3>
                 <p className="project-description">
                   {projectsData['phishy'].shortDescription}
                 </p>
-                
+
                 <div className="project-tech">
                   <span className="tech-tag">FastAPI</span>
                   <span className="tech-tag">LangChain</span>
                   <span className="tech-tag">Mistral 7B</span>
                   <span className="tech-tag">Python</span>
                 </div>
-                
+
                 <div className="project-actions">
-                  <button 
+                  <button
                     onClick={() => openProjectModal('phishy')}
                     className="btn btn-outline project-action-btn"
                   >
                     &gt; View Details
                   </button>
-                  <button className="btn btn-filled project-action-btn" disabled>
-                    &gt; Coming Soon
-                  </button>
+                  <a
+                    href="http://localhost:8000/docs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-filled project-action-btn"
+                  >
+                    &gt; Live API Docs
+                  </a>
                 </div>
               </div>
 
@@ -570,6 +990,77 @@ export default function App() {
                     &gt; In Development
                   </button>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Certifications Section */}
+        <div id="certifications" className={`certifications-section ${certificationsVisible ? 'visible' : ''}`}>
+          <div className="certifications-content">
+            <div className="certifications-header">
+              <h2 className="section-title">
+                <span>&gt;</span> Certifications.cert
+                <span className="status-dot"></span>
+              </h2>
+              <p>Professional certifications and continuous learning journey</p>
+            </div>
+
+            <div className="certifications-grid">
+              {Object.keys(certificationsData).map((certKey) => {
+                const cert = certificationsData[certKey];
+                return (
+                  <div key={certKey} className={`certification-card-compact ${cert.status.toLowerCase().replace('_', '-')}`}>
+                    <div className="cert-header-compact">
+                      <div className="cert-icon-compact">{cert.icon}</div>
+                      <div className="cert-status-compact">
+                        <span className={`status-indicator ${cert.status === 'COMPLETED' ? 'active' : 'pending'}`}></span>
+                        <span className="status-text">{cert.status.replace('_', ' ')}</span>
+                      </div>
+                    </div>
+                    
+                    <h3 className="cert-title-compact">&gt; {cert.title}</h3>
+                    <p className="cert-issuer-compact">{cert.issuer}</p>
+                    <p className="cert-description-compact">{cert.shortDescription}</p>
+                    
+                    <div className="cert-actions-compact">
+                      <button 
+                        onClick={() => openCertificationModal(certKey)}
+                        className="btn btn-outline cert-details-btn"
+                      >
+                        &gt; View Details
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+        {/* Contact Section */}
+        <div className="contact-section">
+          <div className="contact-content">
+            <h2 className="section-title">
+              <span>&gt;</span> Contact.me
+              <span className="status-dot"></span>
+            </h2>
+            
+            <div className="contact-grid">
+              <div className="contact-card">
+                <div className="contact-icon">📧</div>
+                <h3>&gt; Email</h3>
+                <a href="mailto:thomasraisen123@gmail.com" className="contact-link">
+                  thomasraisen123@gmail.com
+                </a>
+              </div>
+              
+              <div className="contact-card">
+                <div className="contact-icon">💼</div>
+                <h3>&gt; LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/raisen-thomas/" target="_blank" rel="noopener noreferrer" className="contact-link">
+                  linkedin.com/in/raisen-thomas
+                </a>
               </div>
             </div>
           </div>
@@ -697,6 +1188,23 @@ export default function App() {
                   </div>
                 </div>
 
+                {(selectedProject === 'phishy' || selectedProject === 'optimax') && projectsData[selectedProject].apiEndpoints && (
+                  <div className="modal-section">
+                    <h3>&gt; API Endpoints</h3>
+                    <div className="api-endpoints-grid">
+                      {projectsData[selectedProject].apiEndpoints.map((endpoint, index) => (
+                        <div key={index} className="api-endpoint-card">
+                          <div className="endpoint-header">
+                            <span className={`http-method ${endpoint.method.toLowerCase()}`}>{endpoint.method}</span>
+                            <code className="endpoint-path">{endpoint.endpoint}</code>
+                          </div>
+                          <p className="endpoint-description">{endpoint.description}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 <div className="modal-section">
                   <h3>&gt; User Roles & Functionality</h3>
                   <div className="user-roles-section">
@@ -735,6 +1243,21 @@ export default function App() {
                         <div className="impact-card">
                           <h4><span>🔧</span> For Contractors</h4>
                           <p>{projectsData[selectedProject].impact.contractors}</p>
+                        </div>
+                      </>
+                    ) : selectedProject === 'optimax' ? (
+                      <>
+                        <div className="impact-card">
+                          <h4><span>🏢</span> For Organizations</h4>
+                          <p>{projectsData[selectedProject].impact.organizations}</p>
+                        </div>
+                        <div className="impact-card">
+                          <h4><span>👥</span> For Users</h4>
+                          <p>{projectsData[selectedProject].impact.users}</p>
+                        </div>
+                        <div className="impact-card">
+                          <h4><span>🚀</span> Technology Innovation</h4>
+                          <p>{projectsData[selectedProject].impact.technology}</p>
                         </div>
                       </>
                     ) : selectedProject === 'phishy' ? (
@@ -802,6 +1325,106 @@ export default function App() {
             </div>
           </div>
         )}
+
+        {/* Certification Modal */}
+        {selectedCertification && (
+          <div className="project-modal-overlay" onClick={closeCertificationModal}>
+            <div className="project-modal" onClick={(e) => e.stopPropagation()}>
+              <div className="modal-header">
+                <div className="modal-title-section">
+                  <div className="modal-icon">{certificationsData[selectedCertification].icon}</div>
+                  <div>
+                    <h2 className="modal-title">&gt; {certificationsData[selectedCertification].title}</h2>
+                    <p className="modal-subtitle">{certificationsData[selectedCertification].issuer}</p>
+                    <div className="cert-status-badge">
+                      <span className={`status-indicator ${certificationsData[selectedCertification].status === 'COMPLETED' ? 'active' : 'pending'}`}></span>
+                      <span className="status-text">{certificationsData[selectedCertification].status.replace('_', ' ')}</span>
+                    </div>
+                  </div>
+                </div>
+                <button className="modal-close" onClick={closeCertificationModal}>
+                  <span>✕</span>
+                </button>
+              </div>
+
+              <div className="modal-content">
+                <div className="modal-section overview-section">
+                  <h3>&gt; Certification Overview</h3>
+                  <div className="overview-content">
+                    <p className="overview-description">{certificationsData[selectedCertification].description}</p>
+                  </div>
+                </div>
+
+                <div className="modal-section">
+                  <h3>&gt; Skills & Competencies</h3>
+                  <div className="cert-skills-modal">
+                    {certificationsData[selectedCertification].skills.map((skill, index) => (
+                      <span key={index} className="skill-tag">{skill}</span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="modal-section">
+                  <h3>&gt; Certification Details</h3>
+                  <div className="cert-details-grid">
+                    {Object.entries(certificationsData[selectedCertification].stats).map(([key, value]) => (
+                      <div key={key} className="cert-detail-item">
+                        <span className="detail-label">{key.replace(/([A-Z])/g, ' $1').replace(/^./, str => str.toUpperCase())}:</span>
+                        <span className="detail-value">{value}</span>
+                      </div>
+                    ))}
+                    {certificationsData[selectedCertification].completionDate && (
+                      <div className="cert-detail-item">
+                        <span className="detail-label">Completed:</span>
+                        <span className="detail-value">{certificationsData[selectedCertification].completionDate}</span>
+                      </div>
+                    )}
+                    {certificationsData[selectedCertification].expectedDate && (
+                      <div className="cert-detail-item">
+                        <span className="detail-label">Expected:</span>
+                        <span className="detail-value">{certificationsData[selectedCertification].expectedDate}</span>
+                      </div>
+                    )}
+                    {certificationsData[selectedCertification].timeline && (
+                      <div className="cert-detail-item">
+                        <span className="detail-label">Timeline:</span>
+                        <span className="detail-value">{certificationsData[selectedCertification].timeline}</span>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                {certificationsData[selectedCertification].verificationLink && (
+                  <div className="modal-actions-footer">
+                    <div className="action-buttons-grid">
+                      <a 
+                        href={certificationsData[selectedCertification].verificationLink} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="btn btn-filled modal-action-btn"
+                      >
+                        <span>🔍</span> 
+                        <div>
+                          <strong>Verify Certificate</strong>
+                          <small>View official verification</small>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Scroll to Top Button */}
+        <button 
+          className={`scroll-to-top ${showNavigation ? 'visible' : ''}`}
+          onClick={() => scrollToSection('home')}
+          aria-label="Scroll to top"
+        >
+          ↑
+        </button>
       </div>
     );
   }
